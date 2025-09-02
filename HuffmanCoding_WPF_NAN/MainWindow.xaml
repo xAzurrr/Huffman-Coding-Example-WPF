@@ -1,0 +1,41 @@
+﻿<Window x:Class="HuffmanCoding_WPF_NAN.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:HuffmanCoding_WPF_NAN"
+        mc:Ignorable="d"
+        Title="Huffman Coding Example [WPF]" 
+        Height="350" Width="500"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen"
+        WindowState="Normal"
+        Background="DarkGray">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/> 
+        </Grid.RowDefinitions>
+
+        <TextBox x:Name="TXTB_Input"
+                 Grid.Row="0"
+                 Height="30"
+                 Margin="0,0,0,10"
+                 Text="Enter text to encode"
+                 Foreground="Gray"/>
+
+        <Button x:Name="BTN_Encode"
+                Grid.Row="1"
+                Height="30"
+                Width="100"
+                Content="Encode"
+                Click="BTN_Encode_Click"/>
+
+        <TextBlock x:Name="TB_Result"
+                   Grid.Row="2"
+                   Margin="0,10,0,0"
+                   TextWrapping="Wrap"/>
+
+    </Grid>
+</Window>
